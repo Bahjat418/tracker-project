@@ -1,0 +1,39 @@
+[
+  {
+    "ip": "37.8.102.31",
+    "browser": "Facebook",
+    "os": "iOS",
+    "device": "mobile",
+    "country": "Palestine",
+    "city": "Salfīt",
+    "lat": 32.0784,
+    "lon": 35.1673,
+    "time": "Thu Mar 12 2026 05:12:36 GMT+0200 (Eastern European Standard Time)",
+    "email": ""
+  },
+  {
+    "ip": "147.236.231.125",
+    "browser": "Facebook",
+    "os": "iOS",
+    "device": "mobile",
+    "country": "Israel",
+    "city": "Tel Aviv",
+    "lat": 32.0804,
+    "lon": 34.7807,
+    "time": "Thu Mar 12 2026 05:14:56 GMT+0200 (Eastern European Standard Time)",
+    "email": ""
+  },
+  {
+    "id": "1773286029687",
+    "ip": "37.8.102.31",
+    "browser": "Facebook",
+    "os": "iOS",
+    "device": "mobile",
+    "country": "Palestine",
+    "city": "Salfīt",
+    "lat": 32.0784,
+    "lon": 35.1673,
+    "time": "Thu Mar 12 2026 05:27:09 GMT+0200 (Eastern European Standard Time)",
+    "email": ""
+  }
+]

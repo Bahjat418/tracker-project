@@ -1,0 +1,16 @@
+{
+  "name": "tracker-project",
+  "version": "1.0.0",
+  "description": "Cybersecurity visitor tracking project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Bahjat",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.6",
+    "express": "^5.2.1",
+    "ua-parser-js": "^2.0.9"
+  }
+}
